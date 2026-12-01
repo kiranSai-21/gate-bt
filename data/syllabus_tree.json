@@ -1,0 +1,267 @@
+{
+  "General Aptitude": {
+    "section_id": "GA",
+    "topics": {
+      "Verbal Aptitude": {
+        "subtopics": [
+          "English grammar",
+          "Vocabulary, idioms, and phrases",
+          "Reading and comprehension",
+          "Narrative sequencing"
+        ]
+      },
+      "Quantitative Aptitude": {
+        "subtopics": [
+          "Data interpretation",
+          "Numerical computation and estimation",
+          "Mensuration and geometry",
+          "Elementary statistics and probability"
+        ]
+      },
+      "Analytical Aptitude": {
+        "subtopics": [
+          "Logic: deduction and induction",
+          "Analogy",
+          "Numerical relations and reasoning"
+        ]
+      },
+      "Spatial Aptitude": {
+        "subtopics": [
+          "Transformation of shapes",
+          "Paper folding, cutting, and patterns"
+        ]
+      }
+    }
+  },
+  "Engineering Mathematics": {
+    "section_id": "BT-S1",
+    "topics": {
+      "Linear Algebra": {
+        "subtopics": [
+          "Matrices and determinants",
+          "Systems of linear equations",
+          "Eigen values and Eigen vectors"
+        ]
+      },
+      "Calculus": {
+        "subtopics": [
+          "Limits, continuity, and differentiability",
+          "Partial derivatives, maxima and minima",
+          "Sequences and series",
+          "Gradient, divergence, and curl"
+        ]
+      },
+      "Differential Equations": {
+        "subtopics": [
+          "First order ODEs",
+          "Higher order ODEs with constant coefficients",
+          "Cauchy's and Euler's equations",
+          "Laplace transforms"
+        ]
+      },
+      "Probability and Statistics": {
+        "subtopics": [
+          "Mean, median, mode and standard deviation",
+          "Probability distributions",
+          "Correlation and regression analysis",
+          "Bayesian Statistics"
+        ]
+      },
+      "Numerical Methods": {
+        "subtopics": [
+          "Solution of algebraic equations",
+          "Numerical integration",
+          "Single step method for differential equations"
+        ]
+      }
+    }
+  },
+  "General Biology": {
+    "section_id": "BT-S2",
+    "topics": {
+      "Biochemistry": {
+        "subtopics": [
+          "Biomolecules - structure and function",
+          "Biological membranes",
+          "Metabolism of carbohydrates, lipids, amino acids and nucleic acids",
+          "Photosynthesis, respiration and electron transport chain",
+          "Enzyme kinetics and inhibition"
+        ]
+      },
+      "Microbiology": {
+        "subtopics": [
+          "Bacterial classification and diversity",
+          "Bacterial cell structure",
+          "Microbial growth and nutrition",
+          "Operons and gene regulation",
+          "Nitrogen fixation",
+          "Microbial diseases and host-pathogen interactions",
+          "Antibiotics and antimicrobial resistance",
+          "Viruses - structure and classification"
+        ]
+      },
+      "Immunology": {
+        "subtopics": [
+          "Lymphoid organs",
+          "Innate immunity and inflammation",
+          "Cytokines and chemokines",
+          "Complement system",
+          "Cellular and humoral immunity",
+          "Antibody diversity and function",
+          "Polyclonal and monoclonal antibodies",
+          "T-cell and B-cell development",
+          "MHC and antigen processing",
+          "Immune tolerance",
+          "Hypersensitivity and autoimmunity",
+          "Immunization and vaccines"
+        ]
+      }
+    }
+  },
+  "Genetics, Cellular and Molecular Biology": {
+    "section_id": "BT-S3",
+    "topics": {
+      "Genetics and Evolutionary Biology": {
+        "subtopics": [
+          "Mendelian inheritance and gene interaction",
+          "Linkage, recombination and chromosome mapping",
+          "Extrachromosomal inheritance",
+          "Microbial genetics",
+          "Horizontal gene transfer and transposable elements",
+          "Chromosomal variation",
+          "Sex determination",
+          "Genetic disorders",
+          "Population genetics",
+          "Epigenetics",
+          "Evolution and speciation"
+        ]
+      },
+      "Cell Biology": {
+        "subtopics": [
+          "Eukaryotic cell structure",
+          "Cell cycle and growth control",
+          "Cell signalling and signal transduction",
+          "Post-translational modifications",
+          "Protein trafficking",
+          "Cell death and autophagy",
+          "Extra-cellular matrix"
+        ]
+      },
+      "Molecular Biology": {
+        "subtopics": [
+          "Gene and chromosome structure",
+          "Mutations and mutagenesis",
+          "Gene expression regulation",
+          "Replication, transcription, translation",
+          "Non-coding RNA and RNA interference",
+          "DNA damage and repair"
+        ]
+      }
+    }
+  },
+  "Fundamentals of Biological Engineering": {
+    "section_id": "BT-S4",
+    "topics": {
+      "Bioreaction Engineering": {
+        "subtopics": [
+          "Rate law and kinetics",
+          "Ideal reactors",
+          "Enzyme immobilization and diffusion effects",
+          "Cell growth kinetics",
+          "Microbial and enzyme reactors",
+          "Optimization and scale up"
+        ]
+      },
+      "Upstream and Downstream Processing": {
+        "subtopics": [
+          "Media formulation and sterilization",
+          "Filtration and centrifugation",
+          "Cell disruption",
+          "Chromatography",
+          "Extraction, adsorption and drying",
+          "Process control and instrumentation"
+        ]
+      }
+    }
+  },
+  "Plant, Animal and Microbial Biotechnology": {
+    "section_id": "BT-S5",
+    "topics": {
+      "Plant Biotechnology": {
+        "subtopics": [
+          "Totipotency and regeneration",
+          "Plant growth regulators",
+          "Tissue culture and cell suspension",
+          "Secondary metabolites and hairy root culture",
+          "Protoplast fusion",
+          "Transgenic plants",
+          "Plastid transformation"
+        ]
+      },
+      "Animal Biotechnology": {
+        "subtopics": [
+          "Animal cell culture",
+          "Hybridoma technology",
+          "Stem cell technology",
+          "Transgenic and knockout animals"
+        ]
+      },
+      "Microbial Biotechnology": {
+        "subtopics": [
+          "Biomass and metabolite production",
+          "Recombinant protein production",
+          "Industrial and food microbiology",
+          "Screening strategies"
+        ]
+      }
+    }
+  },
+  "Recombinant DNA Technology and Other Tools": {
+    "section_id": "BT-S6",
+    "topics": {
+      "Recombinant DNA Technology": {
+        "subtopics": [
+          "Restriction and modification enzymes",
+          "Vectors",
+          "Gene cloning and recombinant proteins",
+          "Transposons and gene targeting"
+        ]
+      },
+      "Molecular Tools": {
+        "subtopics": [
+          "PCR",
+          "DNA/RNA labelling and sequencing",
+          "Blotting techniques",
+          "DNA fingerprinting",
+          "Site-directed mutagenesis",
+          "CRISPR-Cas",
+          "Biosensors",
+          "Protein interaction tools",
+          "Genomics and proteomics"
+        ]
+      },
+      "Analytical Tools": {
+        "subtopics": [
+          "Microscopy",
+          "Spectroscopy",
+          "Electrophoresis",
+          "Microarrays",
+          "Immunoassays",
+          "Flow cytometry",
+          "Sequencing techniques"
+        ]
+      },
+      "Computational Tools": {
+        "subtopics": [
+          "Bioinformatics resources and databases",
+          "Sequence analysis and alignment",
+          "Structure prediction",
+          "Genomics, proteomics, metabolomics",
+          "Gene prediction and functional annotation",
+          "Metagenomics",
+          "Metabolic engineering and systems biology"
+        ]
+      }
+    }
+  }
+}

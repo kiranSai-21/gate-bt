@@ -1,0 +1,10 @@
+{
+  "name": "GATE BT Question Bank",
+  "short_name": "GATE BT",
+  "description": "Free, no-login GATE 2027 Biotechnology question bank with official PYQs (2023-2026).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": []
+}

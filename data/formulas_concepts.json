@@ -1,0 +1,386 @@
+{
+  "Verbal Aptitude": {
+    "section": "General Aptitude",
+    "summary": "Grammar, vocabulary, analogies, and reading comprehension.",
+    "items": [
+      {
+        "title": "Subject-Verb Agreement",
+        "content": "Singular subjects take singular verbs; plural subjects take plural verbs. Collective nouns (e.g., team, committee) take singular verbs when acting as a unit. With 'either...or' / 'neither...nor', the verb agrees with the nearer subject."
+      },
+      {
+        "title": "Analogy & Word Relationships",
+        "content": "Identify the exact relationship (synonym, antonym, part-to-whole, cause-effect, tool-user, degree) between the first pair before evaluating options."
+      },
+      {
+        "title": "Reading Comprehension",
+        "content": "Stick strictly to what can be inferred with certainty from the passage. Avoid outside assumptions or extreme qualifiers ('always', 'never', 'all') unless explicitly stated."
+      }
+    ]
+  },
+  "Quantitative Aptitude": {
+    "section": "General Aptitude",
+    "summary": "Percentages, ratios, algebra, geometry, mensuration, and data interpretation.",
+    "items": [
+      {
+        "title": "Percentages & Ratios",
+        "content": "Percentage change: $\\frac{\\text{New} - \\text{Old}}{\\text{Old}} \\times 100\\%$. Successive percentage changes $a\\%$ and $b\\%$: net change $= a + b + \\frac{ab}{100}\\%$."
+      },
+      {
+        "title": "Permutations & Combinations",
+        "content": "$^nP_r = \\frac{n!}{(n-r)!}$ (order matters); $^nC_r = \\frac{n!}{r!(n-r)!}$ (order does not matter). Circular permutations of $n$ distinct objects: $(n-1)!$."
+      },
+      {
+        "title": "Mensuration & Geometry",
+        "content": "Area of triangle $= \\frac{1}{2} b h$; Circle: $A = \\pi r^2$, $C = 2\\pi r$; Cylinder: $V = \\pi r^2 h$, $CSA = 2\\pi r h$; Sphere: $V = \\frac{4}{3}\\pi r^3$, $SA = 4\\pi r^2$."
+      }
+    ]
+  },
+  "Analytical Aptitude": {
+    "section": "General Aptitude",
+    "summary": "Logical deduction, induction, syllogisms, and numerical reasoning.",
+    "items": [
+      {
+        "title": "Syllogisms & Negation",
+        "content": "Negation of 'Some A are not B' is 'All A are B'. Negation of 'All A are B' is 'Some A are not B'. 'All A are B' implies 'Some A are B' and 'Some B are A'."
+      },
+      {
+        "title": "Number & Letter Series",
+        "content": "Check first/second differences, alternating patterns, squares/cubes ($n^2 \\pm k$, $n^3 \\pm k$), and prime sequences."
+      }
+    ]
+  },
+  "Spatial Aptitude": {
+    "section": "General Aptitude",
+    "summary": "2D/3D transformations, symmetry, paper folding, and tiling.",
+    "items": [
+      {
+        "title": "Plane Tiling (Tessellation)",
+        "content": "A regular $n$-gon can tile a flat plane if its interior angle $\\frac{(n-2)\\cdot 180^\\circ}{n}$ divides $360^\\circ$. Only equilateral triangles ($60^\\circ$), squares ($90^\\circ$), and regular hexagons ($120^\\circ$) tile regularly. Any triangle or quadrilateral (including rhombus) can tile a plane."
+      },
+      {
+        "title": "Symmetry & Paper Folding",
+        "content": "Reflection across a line $L$ maps $(x, y)$ to its mirror image. Unfolding a cut paper doubles the cuts across each fold line."
+      }
+    ]
+  },
+  "Linear Algebra": {
+    "section": "Engineering Mathematics",
+    "summary": "Matrices, determinants, linear systems, eigenvalues, and eigenvectors.",
+    "items": [
+      {
+        "title": "Determinants & Inverse",
+        "content": "For $A_{2\\times 2} = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, $\\det(A) = ad - bc$, $A^{-1} = \\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$. $\\det(AB) = \\det(A)\\det(B)$, $\\det(A^T) = \\det(A)$."
+      },
+      {
+        "title": "Systems of Linear Equations ($AX = B$)",
+        "content": "Consistent iff $\\text{rank}(A) = \\text{rank}([A|B])$. Homogeneous $AX = 0$ has a non-trivial (non-zero) solution iff $\\det(A) = 0$ (for square $A$)."
+      },
+      {
+        "title": "Eigenvalues & Eigenvectors",
+        "content": "Characteristic equation: $\\det(A - \\lambda I) = 0$. Sum of eigenvalues $= \\text{tr}(A) = \\sum a_{ii}$. Product of eigenvalues $= \\det(A)$. If $A\\vec{v} = \\lambda\\vec{v}$, then $A^k\\vec{v} = \\lambda^k\\vec{v}$."
+      }
+    ]
+  },
+  "Calculus": {
+    "section": "Engineering Mathematics",
+    "summary": "Limits, continuity, maxima/minima, sequences, series, and vector calculus.",
+    "items": [
+      {
+        "title": "Standard Limits & L'Hôpital's Rule",
+        "content": "$\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$; $\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2} = \\frac{1}{2}$; $\\lim_{x \\to \\infty} \\left(1 + \\frac{a}{x}\\right)^x = e^a$. For $0/0$ or $\\infty/\\infty$, $\\lim \\frac{f(x)}{g(x)} = \\lim \\frac{f'(x)}{g'(x)}$."
+      },
+      {
+        "title": "Maxima & Minima",
+        "content": "For $f(x)$: $f'(x) = 0$ gives critical points; $f''(x) > 0 \\implies$ local minimum, $f''(x) < 0 \\implies$ local maximum."
+      },
+      {
+        "title": "Infinite Series",
+        "content": "Geometric series $\\sum_{n=0}^{\\infty} ar^n = \\frac{a}{1-r}$ for $|r| < 1$. Sum of first $n$ odd integers: $1 + 3 + 5 + \\dots + (2n-1) = n^2$."
+      },
+      {
+        "title": "Vector Calculus",
+        "content": "Gradient: $\\nabla f = \\frac{\\partial f}{\\partial x}\\hat{i} + \\frac{\\partial f}{\\partial y}\\hat{j} + \\frac{\\partial f}{\\partial z}\\hat{k}$. Divergence: $\\nabla \\cdot \\vec{F}$. Curl: $\\nabla \\times \\vec{F}$. Cross product $\\vec{a} \\times \\vec{b}$ is perpendicular to both $\\vec{a}$ and $\\vec{b}$."
+      }
+    ]
+  },
+  "Differential Equations": {
+    "section": "Engineering Mathematics",
+    "summary": "First-order ODEs, higher-order linear ODEs, Cauchy-Euler, and Laplace transforms.",
+    "items": [
+      {
+        "title": "First-Order Linear ODE",
+        "content": "$\\frac{dy}{dx} + P(x)y = Q(x)$ has integrating factor $IF = e^{\\int P(x)\\,dx}$ and solution $y \\cdot IF = \\int Q(x)\\cdot IF\\,dx + C$."
+      },
+      {
+        "title": "Second-Order Constant Coefficient ODE",
+        "content": "$ay'' + by' + cy = 0 \\implies$ auxiliary equation $am^2 + bm + c = 0$. Real distinct roots $m_1, m_2$: $y = C_1 e^{m_1 x} + C_2 e^{m_2 x}$."
+      },
+      {
+        "title": "Cauchy-Euler Equation",
+        "content": "$x^2 y'' + ax y' + by = 0$. Substitute $x = e^t$ or try $y = x^m$ to get $m(m-1) + am + b = 0$."
+      },
+      {
+        "title": "Laplace Transforms",
+        "content": "$\\mathcal{L}\\{e^{at}\\} = \\frac{1}{s-a}$; $\\mathcal{L}\\{1\\} = \\frac{1}{s}$; $\\mathcal{L}\\{y'(t)\\} = sY(s) - y(0)$."
+      }
+    ]
+  },
+  "Probability and Statistics": {
+    "section": "Engineering Mathematics",
+    "summary": "Descriptive statistics, distributions, correlation, regression, and Bayes' theorem.",
+    "items": [
+      {
+        "title": "Distributions",
+        "content": "Binomial: $P(X=k) = \\binom{n}{k} p^k (1-p)^{n-k}$, $\\mu = np$, $\\sigma^2 = np(1-p)$. Poisson: $P(X=k) = \\frac{\\lambda^k e^{-\\lambda}}{k!}$, $\\mu = \\sigma^2 = \\lambda$."
+      },
+      {
+        "title": "Bayes' Theorem",
+        "content": "$P(A|B) = \\frac{P(B|A)P(A)}{P(B)}$."
+      },
+      {
+        "title": "Correlation & Regression",
+        "content": "Pearson correlation $r = \\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y} \\in [-1, 1]$."
+      }
+    ]
+  },
+  "Numerical Methods": {
+    "section": "Engineering Mathematics",
+    "summary": "Root finding, numerical integration, and ODE stepping.",
+    "items": [
+      {
+        "title": "Newton-Raphson Method",
+        "content": "$x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$ (quadratic convergence)."
+      },
+      {
+        "title": "Trapezoidal & Simpson's 1/3 Rule",
+        "content": "Trapezoidal: $\\int_a^b f(x)\\,dx \\approx \\frac{h}{2}[y_0 + 2(y_1 + \\dots + y_{n-1}) + y_n]$. Simpson's 1/3 ($n$ even): $\\frac{h}{3}[y_0 + 4(y_1 + y_3 + \\dots) + 2(y_2 + y_4 + \\dots) + y_n]$."
+      }
+    ]
+  },
+  "Biochemistry": {
+    "section": "General Biology",
+    "summary": "Biomolecules, membranes, metabolism, bioenergetics, and enzyme kinetics.",
+    "items": [
+      {
+        "title": "Michaelis-Menten Kinetics",
+        "content": "$v_0 = \\frac{V_{\\max}[S]}{K_m + [S]}$, where $V_{\\max} = k_{\\text{cat}}[E]_T$. Catalytic efficiency $= \\frac{k_{\\text{cat}}}{K_m}$."
+      },
+      {
+        "title": "Enzyme Inhibition",
+        "content": "Competitive: $K_m^{\\text{app}} = \\alpha K_m$ (increases), $V_{\\max}$ unchanged. Uncompetitive: both $K_m$ and $V_{\\max}$ decrease by $\\alpha'$. Non-competitive (pure): $V_{\\max}$ decreases, $K_m$ unchanged."
+      },
+      {
+        "title": "Bioenergetics & Beer-Lambert Law",
+        "content": "$\\Delta G = \\Delta G^\\circ + RT \\ln Q$; $\\Delta G^\\circ = -RT \\ln K_{\\text{eq}}$. Beer-Lambert: $A = \\varepsilon c l = -\\log_{10}(T)$ where $T = I/I_0$."
+      },
+      {
+        "title": "Amino Acids & Chiral Centers",
+        "content": "All standard amino acids except Glycine are chiral. Isoleucine and Threonine have two chiral carbons."
+      }
+    ]
+  },
+  "Microbiology": {
+    "section": "General Biology",
+    "summary": "Bacterial structure, growth, operons, nitrogen fixation, viruses, and antibiotics.",
+    "items": [
+      {
+        "title": "Lac Operon Regulation",
+        "content": "Negatively regulated by LacI repressor (allolactose inactivates LacI). Positively regulated by CAP-cAMP when glucose is low."
+      },
+      {
+        "title": "Nitrogen Fixation",
+        "content": "Nitrogenase reduces $N_2 + 8H^+ + 8e^- + 16\\text{ATP} \\to 2NH_3 + H_2 + 16\\text{ADP} + 16P_i$. Leghemoglobin scavenges $O_2$ to protect oxygen-sensitive nitrogenase."
+      },
+      {
+        "title": "Viable Count & Antibiotics",
+        "content": "$\\text{CFU/mL} = \\frac{\\text{Colonies}}{\\text{Volume plated (mL)} \\times \\text{Dilution factor}}$. Chloramphenicol inhibits peptidyl transferase (50S); tetracycline blocks aminoacyl-tRNA binding (30S)."
+      }
+    ]
+  },
+  "Immunology": {
+    "section": "General Biology",
+    "summary": "Innate/adaptive immunity, antibodies, MHC, tolerance, and hypersensitivity.",
+    "items": [
+      {
+        "title": "Antibody Structure & Diversity",
+        "content": "2 heavy + 2 light chains linked by disulfide bonds (cleaved by 2-mercaptoethanol). Diversity via V(D)J recombination, junctional flexibility, somatic hypermutation, and class switching."
+      },
+      {
+        "title": "MHC & Antigen Presentation",
+        "content": "MHC Class I presents endogenous peptides to CD8+ T cells; MHC Class II presents exogenous peptides to CD4+ T cells. Cross-presentation by dendritic cells loads exogenous antigens onto MHC-I."
+      },
+      {
+        "title": "Hypersensitivity Types",
+        "content": "Type I: IgE-mediated (anaphylaxis); Type II: IgG/IgM cytotoxic; Type III: Immune complex; Type IV: T-cell mediated delayed-type (e.g., tuberculin)."
+      }
+    ]
+  },
+  "Genetics and Evolutionary Biology": {
+    "section": "Genetics, Cellular and Molecular Biology",
+    "summary": "Inheritance, linkage mapping, population genetics, epigenetics, and evolution.",
+    "items": [
+      {
+        "title": "Hardy-Weinberg Equilibrium",
+        "content": "$p + q = 1$ and $p^2 + 2pq + q^2 = 1$, assuming no selection, mutation, migration, genetic drift, and random mating."
+      },
+      {
+        "title": "X-Linked Recessive Inheritance",
+        "content": "Carrier mother ($X^A X^a$) $\\times$ normal father ($X^A Y$): 50% of sons are affected ($X^a Y$), 25% of all children are affected sons."
+      },
+      {
+        "title": "Epigenetics",
+        "content": "Heritable gene expression changes without DNA sequence alteration: DNA methylation (CpG islands, usually silencing) and histone modifications (acetylation activates, methylation context-dependent)."
+      }
+    ]
+  },
+  "Cell Biology": {
+    "section": "Genetics, Cellular and Molecular Biology",
+    "summary": "Organelles, cell cycle, signalling, trafficking, apoptosis, and ECM.",
+    "items": [
+      {
+        "title": "Cell Cycle & Checkpoints",
+        "content": "G1/S, G2/M, and spindle assembly checkpoints regulated by Cyclin-CDK complexes. p53 arrests cell cycle at G1 upon DNA damage."
+      },
+      {
+        "title": "Protein Trafficking & Degradation",
+        "content": "Co-translational translocation into ER via SRP. Polyubiquitination (K48-linked) targets proteins to the 26S proteasome."
+      }
+    ]
+  },
+  "Molecular Biology": {
+    "section": "Genetics, Cellular and Molecular Biology",
+    "summary": "DNA replication, transcription, translation, RNAi, and DNA repair.",
+    "items": [
+      {
+        "title": "B-DNA Dimensions",
+        "content": "Pitch $= 3.4\\text{ nm}$ ($10.5\\text{ bp/turn}$), rise per bp $= 0.34\\text{ nm}$. Contour length $= \\text{bp} \\times 0.34\\text{ nm}$."
+      },
+      {
+        "title": "Prokaryotic vs Eukaryotic Replication",
+        "content": "In bacteria, DNA Pol I removes RNA primers ($5' \\to 3'$ exonuclease) and fills gaps; DNA Pol III is the main replicative polymerase."
+      },
+      {
+        "title": "RNA Interference",
+        "content": "miRNA biogenesis: pri-miRNA $\\xrightarrow{\\text{Drosha}}$ pre-miRNA $\\xrightarrow{\\text{Dicer}}$ mature miRNA $\\to$ RISC."
+      }
+    ]
+  },
+  "Bioreaction Engineering": {
+    "section": "Fundamentals of Biological Engineering",
+    "summary": "Reaction kinetics, ideal reactors, Monod growth, mass transfer, and scale-up.",
+    "items": [
+      {
+        "title": "Monod Growth & Chemostat",
+        "content": "$\\mu = \\frac{\\mu_{\\max} S}{K_s + S}$; doubling time $t_d = \\frac{\\ln 2}{\\mu}$. In a chemostat at steady state, $D = \\mu$ (washout when $D > \\mu_{\\max}$)."
+      },
+      {
+        "title": "Degree of Reduction ($\\gamma$)",
+        "content": "Per C-mole $C_c H_h O_o N_n$: $\\gamma = \\frac{4c + h - 2o - 3n}{c}$ (with $N$ as $NH_3$)."
+      },
+      {
+        "title": "Reynolds Number & Scale-Up",
+        "content": "Stirred tank $N_{Re} = \\frac{\\rho N D_i^2}{\\mu}$. Constant $P/V$ scale-up: $N_2 = N_1 (D_1/D_2)^{2/3}$."
+      }
+    ]
+  },
+  "Upstream and Downstream Processing": {
+    "section": "Fundamentals of Biological Engineering",
+    "summary": "Sterilization, filtration, chromatography, and process control.",
+    "items": [
+      {
+        "title": "Thermal Sterilization",
+        "content": "$\\ln(N_0/N) = k_d t$; Decimal reduction time $D = \\frac{2.303}{k_d}$."
+      },
+      {
+        "title": "Chromatography",
+        "content": "Gel filtration (size exclusion): largest molecules elute first, smallest last. Ion exchange: separates by net charge."
+      },
+      {
+        "title": "First-Order Process Control",
+        "content": "$G(s) = \\frac{K_p}{\\tau_p s + 1}$. Step response reaches $63.2\\%$ at $t = \\tau_p$ and $95\\%$ at $t = 3\\tau_p$."
+      }
+    ]
+  },
+  "Plant Biotechnology": {
+    "section": "Plant, Animal and Microbial Biotechnology",
+    "summary": "Tissue culture, PGRs, secondary metabolites, protoplast fusion, and transgenics.",
+    "items": [
+      {
+        "title": "Plant Growth Regulators",
+        "content": "High auxin:cytokinin $\\to$ root formation; high cytokinin:auxin $\\to$ shoot formation. Synthetic auxins: 2,4-D, NAA, IBA."
+      },
+      {
+        "title": "Agrobacterium & Transgenics",
+        "content": "Ti plasmid T-DNA is transferred into plant genome via *vir* genes induced by acetosyringone."
+      }
+    ]
+  },
+  "Animal Biotechnology": {
+    "section": "Plant, Animal and Microbial Biotechnology",
+    "summary": "Animal cell culture, hybridoma technology, stem cells, and transgenics.",
+    "items": [
+      {
+        "title": "Hybridoma & HAT Selection",
+        "content": "Myeloma cells lack HGPRT ($\\text{HGPRT}^-$). Aminopterin blocks *de novo* purine/pyrimidine synthesis; unfused myeloma cells die in HAT medium, while hybridomas survive via salvage pathway using hypoxanthine and thymidine."
+      }
+    ]
+  },
+  "Microbial Biotechnology": {
+    "section": "Plant, Animal and Microbial Biotechnology",
+    "summary": "Industrial metabolites, biofuels, bioplastics, and recombinant proteins.",
+    "items": [
+      {
+        "title": "Anaerobic Biogas Production",
+        "content": "Four sequential stages: Hydrolysis $\\to$ Acidogenesis $\\to$ Acetogenesis $\\to$ Methanogenesis."
+      }
+    ]
+  },
+  "Recombinant DNA Technology": {
+    "section": "Recombinant DNA Technology and Other Tools",
+    "summary": "Restriction enzymes, cloning/expression vectors, and gene targeting.",
+    "items": [
+      {
+        "title": "Cloning Vectors & Insert Capacity",
+        "content": "Plasmid ($<10\\text{ kb}$) $<$ Phage $\\lambda$ ($\\sim 20\\text{ kb}$) $<$ Cosmid ($\\sim 45\\text{ kb}$) $<$ BAC ($\\sim 300\\text{ kb}$) $<$ YAC ($>1\\text{ Mb}$)."
+      }
+    ]
+  },
+  "Molecular Tools": {
+    "section": "Recombinant DNA Technology and Other Tools",
+    "summary": "PCR, sequencing, blotting, RFLP, and CRISPR-Cas9.",
+    "items": [
+      {
+        "title": "Blotting Techniques",
+        "content": "Southern: DNA; Northern: RNA; Western: Protein."
+      },
+      {
+        "title": "CRISPR-Cas9",
+        "content": "Requires Cas9 endonuclease, PAM sequence ($5'\\text{-NGG-}3'$ for SpCas9), and engineered single-guide RNA (sgRNA, synthetic fusion of crRNA + tracrRNA)."
+      }
+    ]
+  },
+  "Analytical Tools": {
+    "section": "Recombinant DNA Technology and Other Tools",
+    "summary": "Microscopy, spectroscopy, electrophoresis, ELISA, and flow cytometry.",
+    "items": [
+      {
+        "title": "Spectroscopy & NMR",
+        "content": "NMR Larmor frequency: $\\nu = \\frac{\\gamma B_0}{2\\pi}$. CD spectroscopy measures protein secondary structure ($\\alpha$-helix, $\\beta$-sheet)."
+      },
+      {
+        "title": "ELISA",
+        "content": "Commonly uses Horseradish Peroxidase (HRP) or Alkaline Phosphatase (AP) conjugated to detection antibodies."
+      }
+    ]
+  },
+  "Computational Tools": {
+    "section": "Recombinant DNA Technology and Other Tools",
+    "summary": "Bioinformatics databases, sequence alignment, and structure prediction.",
+    "items": [
+      {
+        "title": "Sequence Alignment",
+        "content": "Needleman-Wunsch: Global alignment; Smith-Waterman: Local alignment; PSI-BLAST: Iterative profile search for remote homologs."
+      }
+    ]
+  }
+}
